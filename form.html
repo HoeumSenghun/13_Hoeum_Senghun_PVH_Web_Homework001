@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercise</title>
+</head>
+<body>
+    <fieldset>
+        <legend><b>We appreciate your sharing!</b></legend><br>
+        <form>
+            <label for="fullName">Full Name:</label>
+            <input type="text" id="fullName" name="fullName" placeholder="Hoeum Senghun">
+            <br><br>
+            <label for="gender">Gender</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label>
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="eamil" placeholder="senghun@gmail.com" required>
+            <br><br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" placeholder="*****">
+            <br><br>
+            <label for="birthday">Birthday:</label>
+            <input type="date" id="birthday" name="birthday">
+            <br><br>
+            <label for="profile">Profile:</label>
+            <input type="file" id="profile" name="profile">
+            <br><br>
+            <label for="phone">Local's Contact:</label>
+            <span><sup>+855</sup></span>
+            <input type="tel" id="phone" name="phone" placeholder="12 345 678" pattern="^\d{2} \d{3} \d{3}$" required>
+            <br><br>
+            <label for="place">Among these places, how many have you visited?</label>
+            <br><br>
+            <input type="checkbox" id="koh_touch" name="place" value="koh_touch">
+            <label for="koh_touch">Koh Touch</label>
+            <input type="checkbox" id="long_set_beach" name="place" value="long_set_beach">
+            <label for="long_set_beach">Long Set Beach</label>
+            <input type="checkbox" id="sok_san_beach" name="place" value="sok_san_beach">
+            <label for="sok_san_beach">Sok San Beach</label>
+            <input type="checkbox" id="prek_svay" name="place" value="prek_svay">
+            <label for="prek_svay">Prek Svay</label>
+            <br><br>
+            <label for="rating">How much do you satisfy <strong>Koh Rong</strong>?</label>
+            <br><br>
+            <input type="radio" id="bad" name="rating" value="bad">
+            <label for="bad">Too bad Expercience</label>
+            <meter min="0" max="100" value="19" low="20" high="80" optimum="100"></meter>
+            <br><br>
+            <input type="radio" id="average" name="rating" value="average">
+            <label for="average">Average</label>
+            <meter min="0" max="100" value="50" low="20" high="80" optimum="100"></meter>
+            <br><br>
+            <input type="radio" id="satisfied" name="rating" value="satisfied">
+            <label for="satisfied">Very Satisfied</label>
+            <meter min="0" max="100" value="100" low="20" high="80" optimum="100"></meter>
+            <br><br>
+            <div>
+                <textarea id="feedback" name="feedback" rows="10" cols="60" placeholder="Please give us your overal feedback"></textarea>
+            </div>
+            <br>
+            <button type="submit" value="submit">submit</button>
+        </form>
+    </fieldset>
+    <p>If you have any issues, please let us know : <a href="mailto:kshrd@gmail.com">info.kshrd@gmail.com</a></p>
+</body>
+</html>
